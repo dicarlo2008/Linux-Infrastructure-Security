@@ -37,7 +37,7 @@ Sistema próprio de defesa automatizada e monitoramento de segurança, com paine
 | IPs únicos bloqueados | **2.760** |
 | Bloqueios nos últimos 30 dias | **514** |
 
-👉 **Arquitetura e detalhes:** [Edge Security Stack](https://github.com/dicarlo2008/edge-security-stack)
+👉 **Arquitetura e detalhes:** [Edge Security Stack](https://github.com/dicarlo2008/Sentinela-Edge-Defense)
 
 ---
 
